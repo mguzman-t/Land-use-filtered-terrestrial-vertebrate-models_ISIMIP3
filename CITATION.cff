@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite the archived version using the DOI below."
+
+type: software
+
+title: "Land-use filtering framework for ISIMIP3 terrestrial vertebrate species distribution models"
+
+version: "1.0.0"
+
+date-released: 2026-12-09
+
+authors:
+  - family-names: Guzman-Torres
+    given-names: Mirely
+    affiliation: "Wyss Academy for Nature, University of Bern, Switzerland"
+
+abstract: >-
+  Scripts and supporting data for incorporating species-specific habitat
+  suitability weights and land-use information into climate-based species
+  distribution models of terrestrial vertebrates under ISIMIP3.
+  The workflow derives habitat suitability weights from IUCN habitat
+  preferences and land-cover correspondences, processes historical and
+  future land-use data, and generates climate-only and land-use-filtered
+  species distribution model outputs.
+
+keywords:
+  - species distribution models
+  - land-use filtering
+  - biodiversity
+  - ISIMIP3
+  - habitat suitability
+  - terrestrial vertebrates
+  - climate change
+
+license: MIT
+
+repository-code: "https://github.com/mguzman-t/Land-use-filtered-terrestrial-vertebrate-models_ISIMIP3"
+
+doi: "10.5281/zenodo.25012232"
+
+url: "https://doi.org/10.5281/zenodo.25012232"
