@@ -96,10 +96,10 @@ else:
 # 2. PATHS & FILENAME SETUP
 # ============================================================
 BASE = "/capacity/occr_davin/mguzman/P1"
-SDM_DIR = f"{BASE}/data/SDMs_Dirk/isimip/isimip3/isimip3sdm"
+SDM_DIR = f"{BASE}/data/SDMs/isimip/isimip3/isimip3sdm"
 
-WEIGHT_CSV = f"{BASE}/Approach3_esacci/data/Aff_suit_mean/{args.taxa}_ISIMIP_hybrid.csv"
-BRIDGE_PATH = f"{BASE}/data/taxonomy/final_taxonomic_lookup_table.csv"
+WEIGHT_CSV = f"{BASE}/ISIMIP_dataset/LUF_git/data/Lumbierres_only_mean/{args.taxa}_ISIMIP_lumb.csv"
+BRIDGE_PATH = f"{BASE}/ISIMIP_dataset/LUF_git/data/final_taxonomic_lookup_table.csv"
 
 # Extract provider (e.g., 'magpie' from 'magpie_ssp' or 'magpie_gfdl-esm4')
 lu_provider = args.model.split("_")[0].lower()
