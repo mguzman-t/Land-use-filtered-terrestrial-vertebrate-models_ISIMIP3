@@ -1,4 +1,4 @@
-<img width="2909" height="2268" alt="image" src="https://github.com/user-attachments/assets/37106bca-e851-400d-9afe-5b76f6ad35fe" /># Land-use filtering for ISIMIP3 terrestrial vertebrate species distribution models
+# Land-use filtering for ISIMIP3 terrestrial vertebrate species distribution models
 
 This repository contains the scripts and supporting reference tables used to apply species-specific land-use filters to climate-based terrestrial vertebrate species distribution model (SDM) outputs for ISIMIP3. It documents the land-use component of the model framework described in the manuscript *ISIMIP3sdm v.1.0.0: Biodiversity models for the third round of the Inter-Sectoral Impact Model Intercomparison Project Phase 3* (Karger, Guzman-Torres, Davin and Zurell; EGUsphere manuscript **egusphere-2026-7824**, submitted to *Geoscientific Model Development*).
 
