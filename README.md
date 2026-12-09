@@ -1,4 +1,4 @@
-# Land-use filtering for ISIMIP3 terrestrial vertebrate species distribution models
+<img width="2909" height="2268" alt="image" src="https://github.com/user-attachments/assets/37106bca-e851-400d-9afe-5b76f6ad35fe" /># Land-use filtering for ISIMIP3 terrestrial vertebrate species distribution models
 
 This repository contains the scripts and supporting reference tables used to apply species-specific land-use filters to climate-based terrestrial vertebrate species distribution model (SDM) outputs for ISIMIP3. It documents the land-use component of the model framework described in the manuscript *ISIMIP3sdm v.1.0.0: Biodiversity models for the third round of the Inter-Sectoral Impact Model Intercomparison Project Phase 3* (Karger, Guzman-Torres, Davin and Zurell; EGUsphere manuscript **egusphere-2026-7824**, submitted to *Geoscientific Model Development*).
 
@@ -8,12 +8,24 @@ This repository provides the preprocessing and processing scripts used to genera
 
 The workflow derives species-specific compatibility weights for eight ISIMIP land-use categories from IUCN habitat preferences, an ESA-CCI/IUCN habitat association crosswalk (Lumbierres et al., 2022), and an ESA-CCI-to-ISIMIP land-use correspondence table. It then combines these weights with grid-cell land-use fractions and multiplies the resulting land-use suitability score by the climate-based SDM score:
 
-\[
-L_{s,g}=\sum_{k=1}^{8}w_{s,k}f_{k,g}, \qquad
-q^{CL}_{s,g}=q^{C}_{s,g}L_{s,g}.
-\]
+$$
+L_{s,g} = \sum_{k=1}^{8} w_{s,k} f_{k,g}
+$$
 
-Here, \(w_{s,k}\) is the compatibility weight of species \(s\) for land-use class \(k\), \(f_{k,g}\) is that class's fractional cover in grid cell \(g\), and \(q^C\) is the existing climate-based SDM score. The product \(q^{CL}\) is a **habitat-weighted suitability score**, not an independently calibrated probability of occupancy. The land-use filter is applied after SDM fitting; the SDMs are not refitted.
+$$
+q^{CL}_{s,g} = q^{C}_{s,g} \times L_{s,g}
+$$
+
+where:
+- $L_{s,g}$ is the land-use suitability score for species $s$ in grid cell $g$.
+- $w_{s,k}$ is the species-specific habitat suitability weight for land-use class $k$.
+- $f_{k,g}$ is the fractional cover of land-use class $k$ in grid cell $g$.
+- $q^{C}_{s,g}$ is the climate-based SDM suitability score (0-1).
+- $q^{CL}_{s,g}$ is the resulting land-use-filtered suitability score.
+
+The resulting $q^{CL}_{s,g}$ is interpreted as a habitat-weighted suitability score rather than an independently calibrated probability of occupancy. 
+
+The land-use filter is applied after SDM fitting; the SDMs are not refitted.
 
 The eight land-use classes are primary forests, secondary forests, primary non-forests, secondary non-forests, rainfed cropland, irrigated cropland, pastures and urban areas.
 
@@ -104,4 +116,4 @@ The repository provides the land-use post-processing implementation and supporti
 
 **Associated manuscript:** Karger, D. N., Guzman-Torres, M., Davin, E. L., and Zurell, D. *ISIMIP3sdm v.1.0.0: Biodiversity models for the third round of the Inter-Sectoral Impact Model Intercomparison Project Phase 3*. Submitted to *Geoscientific Model Development*.
 
-When a Zenodo DOI has been assigned to the software release, add the version-specific DOI here and cite that archived version for reproducibility. The software licence is specified in the repository's `LICENSE` file.
+The software licence is specified in the repository's `LICENSE` file.
